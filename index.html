@@ -3,9 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сложно сосредоточиться</title>
-    <script src="./scripts/script.js"></script>
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+    <script src="./scripts/script.js" defer></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
@@ -35,6 +45,31 @@
           </li>
         </ul>
       </nav>
+      <span class="header__record" aria-hidden="true">REC</span>
+      <h1 class="hero-title">no focus</h1>
+      <p class="header__description title-decor">Что делать, когда не можешь делать ничего<br>Или почему нам так сложно сконцентрироваться, особенно когда очень надо</p>
     </header>
+    <main class="content">
+      <section class="section section_split"><h2 class="section__title">Почему сосредоточиться так сложно</h2><div class="articles">
+        <article><h3 class="title-decor">Многозадачность</h3><p>Особенно сложно сосредоточиться, когда задач много и все они кажутся срочными. Переключаясь между делами, мозг тратит время на возвращение к каждой задаче.</p></article>
+        <article><h3 class="title-decor">Дофамин</h3><p>Уведомления, сообщения и новые впечатления привлекают внимание. Быстрое вознаграждение отвлекает от дел, результат которых появится позже.</p></article>
+      </div></section>
+      <section class="section"><h2 class="section__title">Что снижает концентрацию внимания?</h2><div class="articles articles_columns">
+        <article><h3 class="title-decor">Многозадачность</h3><p>Несколько задач одновременно требуют постоянного переключения внимания и отнимают силы.</p></article>
+        <article><h3 class="title-decor">Еда</h3><p>Питание и режим дня влияют на самочувствие и способность сосредоточиться.</p></article>
+        <article><h3 class="title-decor">Гаджеты</h3><p>Поток сообщений и новостей мешает удерживать внимание на одном деле.</p></article>
+      </div></section>
+      <section class="section section_split"><h2 class="section__title">Как концентрироваться лучше, чем золотая рыбка</h2><div class="articles"><h3 class="title-decor">Пять простых советов</h3>
+        <article><h4 class="title-decor title-decor_regular">Представьте небо и облака</h4><p>Позвольте мыслям приходить и уходить, возвращая внимание к текущей задаче.</p></article>
+        <article><h4 class="title-decor title-decor_regular">Включите музыку</h4><p>Подберите спокойный фон, который поможет не отвлекаться на окружающие звуки.</p></article>
+        <article><h4 class="title-decor title-decor_regular">Прогуляйтесь</h4><p>Перерыв и движение помогают отдохнуть и вернуться к работе.</p></article>
+        <article><h4 class="title-decor title-decor_regular">Хорошо ешьте</h4><p>Регулярное питание поддерживает силы в течение дня.</p></article>
+        <article><h4 class="title-decor title-decor_regular">Читайте</h4><p>Чтение тренирует внимание и помогает погрузиться в одну тему.</p></article>
+      </div></section>
+      <section class="section gallery"><h2 class="title-decor">А можно в картинках?</h2><div class="gallery__grid">
+        <img src="./images/sunset.png" alt="Закат" loading="lazy"><img src="./images/ice-cream.png" alt="Мороженое" loading="lazy"><img src="./images/tape.png" alt="Аудиокассета" loading="lazy"><img src="./images/books.png" alt="Книги" loading="lazy"><img src="./images/street.png" alt="Городская улица" loading="lazy">
+      </div></section>
+    </main>
+    <footer class="footer decorated-zone"><h2 class="hero-title">focus</h2></footer>
   </body>
 </html>
